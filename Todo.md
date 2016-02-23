@@ -1,4 +1,4 @@
-moving from pyasn1 to tiny /
+moving from pyasn1 to tiny \
 from rdpy import *
 rdpc = RDPConfig('10.1.0.50', 3389, 10)
 rdpc.rdpsocket.connect()
