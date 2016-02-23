@@ -4,6 +4,7 @@ from rdpy import *
 rdpc = RDPConfig('10.1.0.50', 3389, 10)
 rdpc.rdpsocket.connect()
 resp = rdpc.rdpsocket.send(x224BasicRequest().pdu)
+
 \# check for response length 11
 x224ConnectionConfirm(resp)
 resp = rdpc.rdpsocket.send(MCSConnectInitial(ENCRYPTION_METHOD_56BIT).pdu)
